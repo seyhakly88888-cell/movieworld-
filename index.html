@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+    
+</style>
+<body>
+    <!-- navber -->
+   <nav class="header navbar bg-body-tertiary fixed-top navbar-expand-lg px-md-3">
+    <div class="container-fluid">
+      <a class="navbar-brand fs-2 fw-medium" href="#"><i>WORLD MOVIES</i></a>
+      <!-- = -->
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+        aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- = -->
+      <div class="offcanvas offcanvas-end w-75" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><i>WORLD MOVIES</i></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+      <ul class="navbar-nav justify-content-center gap-4 flex-grow-1 pe-3">
+        <li class="nav-item">
+              <a class="nav-link fs-5" aria-current="page" href="#">Home</a>
+            </li>
+           
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle fs-5" href="#menu" id="foodDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Movie type</a>
+              <ul class="dropdown-menu" aria-labelledby="foodDropdown">
+                <li><a class="dropdown-item" href="#Burger">Chinese Drama</a></li>
+                <li><a class="dropdown-item" href="#Chicken">Hollewood</a></li>
+                <li><a class="dropdown-item" href="#Pizza">Cartoon</a></li>
+                
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link  fs-5" href="#drinks" id="drinksDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">App</a>
+             
+            </li>
+
+            <li class="nav-item ">
+              
+              <a  class="nav-link fs-5" href="#contact">Contact Us <i class="fa-solid fa-address-book"></i> </a>
+            </li>
+           
+         
+           <li class="flag">
+              
+              <a  class="nav-link fs-5" href="#contact"><img id="translate" src="./img/Flag_of_Cambodia.svg.png" alt=""></a>
+            </li>
+           <li class="flag">
+              
+              <a  class="nav-link fs-5" href="#contact"><img id="translate" src="./img/Flag_of_the_United_States.svg.webp" alt=""></a>
+            </li>
+        </ul>
+        
+      <form class="d-flex" role="search">
+        <input id="search-bar" class="form-control " type="search" placeholder="Search" aria-label="Search"/>
+       <div class="position-relative">  
+        <i style="cursor: pointer; font-size: 40px; margin-top: 13px; margin-left: 20px;" class="fa-solid fa-bag-shopping " data-bs-target="#offcanvasScrolling" data-bs-toggle="offcanvas"></i>
+        <div id="cart-count" class="active-cart">2</div>
+       </div>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- Slide -->
+<div id="carouselExampleDark" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+<!-- slide1 -->
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="4000">
+      <img src="./img/hollewood.webp" class="d-block w-100 hero-img">
+      <div class="carousel-caption d-flex flex-column align-content-center justify-content-center text-center">
+        <h5 style="font-family: Libre Baskerville, serif;" class="fw-bold display-5 " >Welcome To <span style="color: rgb(189, 235, 6);font-family: facon;">WORLD MOVIES</span></h5>
+        <p style="font-family: Playwrite DE SAS, cursive;"><i>More than Just movies🎬.</i></p>
+        <div class="mt-3 d-flex justify-content-center gap-3">
+          <a style="font-family: g; color:black;" href="#menu" class="btn btn-warning ">Explore Menu</a>
+          <a style="font-family: g;" href="#contact" class="btn border-secondary-subtle text-white ">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    
+<!-- slide2 -->
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="./img/cartoon.webp" class="d-block w-100 hero-img">
+      <div class="carousel-caption d-flex flex-column align-content-center justify-content-center text-center">
+        <h5 style="font-family: b;"class="display-5 fw-bold" >The Best <span  style="color: rgb(189, 235, 6);">Website movies</span> Ever</h5>
+        <p style="font-family: a; font-size: 30px;" >Come and wacth now🫶🏻 .</p>
+      </div>
+    </div>
+<!-- slide3 -->
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="./img/chinese back.webp" class="d-block w-100 hero-img">
+      <div class="carousel-caption d-flex flex-column align-content-center justify-content-center text-center">
+        <h5 style="color: rgb(189, 235, 6); font-family: b;" class="display-5 fw-bold " >CHINESE DRAMA</h5>
+        <p style="font-family: a; font-size: 30px;">Enjoy watching with your chinese drama🎧.</p>
+      </div>
+    </div>
+  </div>
+
+<!-- control -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- Our Menu -->
+<div  class="Our-menu">
+  <h2 style="font-family: c;margin-top: 70px; color: red;" id="Our-menu" class="text-center fw-bold">Our Menu</h2>
+  <p style="font-family: autumn; font-size: 25px;" class="text-center"><i>Please choose to order our foods below</i></p>
+
+
+</div>
+<!-- name of food  -->
+ <div id="menu" class="container-fluid my-4">
+  <h2 style="font-family: d; font-size: 50px; color: red;">-Chinese Drama</h2>
+  <div id="show-product" class="row g-4">
+       
+        <div class="col-12 col-sm-6  col-lg-3">
+          <div id="card" class="card h-100 ">
+            <img src="./img/love in the cloud.jpg"
+              class="card-img-top img-fixed" alt="">
+              <div class="iteam-view">
+              <span><i id="icon" class="fa-solid fa-video"></i> 36EP</span>
+              <span><i id="icon" class="fa-solid fa-eye"></i> 600K</span>
+            </div>
+            <div class="card-body">
+              <h5 id="title" class="card-title fs-4">Love in the cloud</h5>
+              
+             
+              <button >Watch Now<i id="icon" class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6  col-lg-3">
+          <div id="card" class="card h-100 ">
+            <img src="./img/The stary love.jpg"
+              class="card-img-top img-fixed" alt="">
+            <div class="iteam-view">
+              <span><i id="icon" class="fa-solid fa-video"></i> 35EP</span>
+              <span><i id="icon" class="fa-solid fa-eye"></i> 400K</span>
+            </div>
+            <div class="card-body">
+              <h5 id="title" class="card-title fs-4">The stary Love</h5>
+             
+              <button >Watch Now<i id="icon" class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6  col-lg-3">
+          <div id="card" class="card h-100 ">
+            <img src="./img/Eternal Love.jpg"
+              class="card-img-top img-fixed" alt="">
+              <div class="iteam-view">
+              <span><i id="icon" class="fa-solid fa-video"></i> 45EP</span>
+              <span><i id="icon" class="fa-solid fa-eye"></i> 700K</span>
+            </div>
+            <div class="card-body">
+              <h5 id="title" class="card-title fs-4">Eternal Love</h5>
+             
+              <button >Watch Now<i id="icon" class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6  col-lg-3">
+          <div id="card" class="card h-100 ">
+            <img src="./img/moonlight mystique.jpg"
+              class="card-img-top img-fixed" alt="">
+              <div class="iteam-view">
+              <span><i id="icon" class="fa-solid fa-video"></i> 39EP</span>
+              <span><i id="icon" class="fa-solid fa-eye"></i> 900K</span>
+            </div>
+            <div class="card-body">
+              <h5 id="title" class="card-title fs-4">Moonlight mystique</h5>
+             
+              <button >Watch Now<i id="icon" class="fa-solid fa-play"></i></button>
+            </div>
+          </div>
+        </div>
+         
+        
+     
+        
+      
+ 
+        
+    </div>
+  </div>
+ </div>
+ 
+ <!-- App Download -->
+<div id="app" class="container my-5">
+  <h2 class="text-center mb-3 fw-bold">Download App With</h2>
+  <p class="text-center fs-5 text-muted mb-4">
+    Get your favorite coffee delivered faster, earn rewards, and enjoy exclusive offers by downloading our mobile app.
+  </p>
+
+  <div class="d-flex flex-wrap justify-content-center gap-3">
+    <!-- Google Play -->
+    <a href="#" target="_blank">
+      <img src="https://freelogopng.com/images/all_img/1664287128google-play-store-logo-png.png" 
+           alt="Google Play" class="store-btn">
+    </a>
+
+    <!-- App Store -->
+    <a href="#" target="_blank">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt2AB63zv7sETfbkjYyM2ZmTT6eVYF1eGP1Q&s" 
+           alt="App Store" class="store-btn">
+    </a>
+  </div>
+</div>
+
+
+ <!-- =================================================== -->
+  <!-- Footer -->
+<footer id="contact" class="bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- About -->
+      <div class="col-12 col-md-4">
+        <h4 class="fw-bold"><i>Etec-Fastfood</i></h4>
+        <p class="">
+          Serving smiles in every bite 🍔.
+          Hot, fresh meals, speedy delivery, and tasty moments anytime.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-md-2">
+        <h5 class="fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#Our-menu" class="text-light text-decoration-none">Menu</a></li>
+          <li><a href="#app" class="text-light text-decoration-none">App</a></li>
+          <li><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-6 col-md-3">
+        <h5 class="fw-bold">Contact</h5>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-geo-alt-fill me-2"></i> Phnom Penh, Cambodia</li>
+          <li><i class="bi bi-telephone-fill me-2"></i> +855 88 925 1633</li>
+          <li><i class="bi bi-envelope-fill me-2"></i> support@etecfastfood.com</li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="col-12 col-md-3">
+        <h5 class="fw-bold">Follow Us</h5>
+        <div class="d-flex gap-3 fs-4">
+          <a href="#" class="text-light"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-light"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <hr class="my-4 border-light">
+
+    <!-- Bottom Bar -->
+    <div class="text-center pb-3">
+      <p class="mb-0">&copy; 2025 <i>E-Coffee</i>. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- Offcanvas Cart Payments -->
+<div class="offcanvas offcanvas-end" data-bs-scroll="true" data-bs-backdrop="false"
+  tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+  <div class="offcanvas-header border-bottom">
+    <h5 class="offcanvas-title fw-bold" id="offcanvasScrollingLabel">
+      <i class="bi bi-cart4"></i> Your Cart
+    </h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div  class="offcanvas-body d-flex flex-column justify-content-between">
+
+    <!-- Cart Items -->
+    <div id="cart-item" class="cart-items">
+
+        <div class="d-flex align-items-center mb-3 border-bottom pb-2">
+        <img src="./img/Classic Margherita Pizza.webp" alt="" class="rounded me-3" style="width:60px; height:60px; object-fit:cover;">
+        <div class="flex-grow-1">
+          <h6 class="mb-0">pizaa</h6>
+          <small class="text-muted">5$</small>
+          <div class="d-flex align-items-center mt-1">
+            <button class="btn btn-sm btn-outline-secondary">-</button>
+            <input type="text" class="form-control form-control-sm text-center mx-1" value="2" style="width: 45px;" readonly>
+            <button class="btn btn-sm btn-outline-secondary">+</button>
+          </div>
+        </div>
+        <div class="d-flex flex-column align-items-end ms-2">
+          <span class="fw-bold">5$</span>
+          <button class="btn btn-sm btn-outline-danger mt-1">
+            <i class="bi bi-trash"></i>
+          </button>
+        </div>
+      </div>
+      <div class="cart-summary border-top pt-3">
+      <div class="d-flex justify-content-between mb-2">
+        <span>Subtotal</span>
+        <span class="fw-bold">5$</span>
+      </div>
+      <div class="d-flex justify-content-between mb-3">
+        <span>Delivery</span>
+        <span class="fw-bold">1$</span>
+      </div>
+      <div class="d-flex justify-content-between fs-5 fw-bold">
+        <span>Total</span>
+        <span>6$</span>
+      </div>
+      <button  Onclick="Checkout() "  class="btn btn-warning w-100 mt-3 ">Proceed to Checkout</button>
+    </div>
+
+     
+
+        
+      
+
+    </div>
+
+  </div>
+</div>
+
+</body>
+<script src="./data.js"></script>
+</html>

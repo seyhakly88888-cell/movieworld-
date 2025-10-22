@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@font-face {
+  font-family: "blazed";
+  src: url(./Blazed.ttf);
+}
+@font-face {
+  font-family: "facon";
+  src: url(./Facon.ttf);
+}
+@font-face {
+  font-family: "autumn";
+  src: url(./Autumn\ History\ Demo.otf);
+}
+@font-face {
+  font-family: "a";
+  src: url(./Lucy\ Said\ Ok\ Personal\ Use.ttf);
+}
+@font-face {
+  font-family: "b";
+  src: url(./Quivert.ttf);
+}
+@font-face {
+  font-family: "c";
+  src: url(./Rockybilly.ttf);
+}
+@font-face {
+  font-family: "d";
+  src: url(./Awesome.ttf);
+}
+@font-face {
+  font-family: "e";
+  src: url(./Angelos.ttf);
+}
+@font-face {
+  font-family: "f";
+  src: url(./Valty\ DEMO.otf);
+}
+@font-face {
+  font-family: "g";
+  src: url(./Rasedia-Regular.otf);
+}
+@font-face {
+  font-family: "h";
+  src: url(./Blinery.otf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+
+      height: auto;
+      width: 100%;
+    }
+    .header{
+        height: 100px;
+        width: 100%;
+       transition: background 0.3s ease;
+    }
+    .hero-img {
+      height: 100vh; /* full screen */
+      object-fit: cover;
+    }
+     .carousel-caption {
+      bottom: 0;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+    }
+
+    /* Responsive Typography */
+    .carousel-caption h1 {
+      font-size: clamp(1.5rem, 5vw, 3rem);
+    }
+
+    .carousel-caption p {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+    }
+
+    /* Buttons */
+    .carousel-caption .btn {
+      font-size: clamp(0.9rem, 2.5vw, 1rem);
+      border-radius: 25px;
+    }
+    .navbar-brand{
+        font-size: 10px;
+        font-family: "facon";
+       
+        color: brown;
+
+    }
+    .active-cart{
+      position: absolute;
+      width: 19px;
+      height: 18px;
+      font-size: 13px;
+      text-align: center;
+      background-color: red;
+      border-radius: 50%;
+      top: 16%;
+      right: 7%;
+
+    }
+    /* ///navbar */
+  
+    .nav-item a{
+        font-family: e;
+        color: black;
+        
+        margin-top: 15px;
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .nav-item  ul li a{
+      font-family: "Playwrite DE SAS", cursive;
+    }
+   
+    .nav-item a:hover{
+       transition: all 0.3s ease-in-out;
+       transform: scale(1.1);
+       
+        color: red;
+        
+        text-align: center;
+        
+        
+    }
+  
+
+    /* Mobile */
+@media (max-width: 767px) {
+  .hero-img {
+    height: 70vh;
+  }
+  
+}
+
+
+
+
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-img {
+    height: 50vh;
+  }
+  
+}
+
+
+@media (min-width: 1024px) and (max-width: 1600px) {
+  .hero-img {
+    height: 90vh;
+  }
+  .nav-link a{
+    font-size: 5px !important;
+
+  
+}
+}
+    #card {
+      margin-top: 10px;
+     position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.4s;
+      
+    }
+    #card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    #card:hover img {
+  transform: scale(1.1);
+  transition: transform 0.4s ease;
+}
+
+    #card button {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 150px;
+      height: 50px;
+      margin: 0;
+      font-family: g;
+      background:rgba(255, 0, 0, 0.919);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      opacity: 0;
+      transition: 0.3s;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    #card button:hover{
+      box-shadow: rgb(204, 219, 232) 3px 3px 6px 0px inset, rgba(255, 255, 255, 0.5) -3px -3px 6px 1px inset;
+    }
+
+    /* Hover effect */
+    #card:hover {
+      transform: scale(1.05);
+    }
+
+    #card:hover button {
+      opacity: 1;
+      bottom: 20px;
+    }
+  .card:hover .card-body h5,
+.card:hover .card-body p {
+  opacity: 0;
+  /* visibility: hidden; */
+  transition: opacity 0.3s ease;
+}
+.store-btn {
+    height: 60px;
+    width: auto;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .store-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  #translate{
+    width: 80px;
+  }
+#icon1{
+    margin-left: 10px;
+   
+    font-size: 20px;
+  }
+  .iteam-view{
+      width: 100%;
+      height: auto;
+      display: flex;
+      justify-content:space-between;
+      align-items: center ;
+      padding: 0 10px;
+      z-index: 1000;
+      position: absolute;
+      bottom: 28%;
+      span{
+        font-size: 11px;
+        color: white;
+        width: 75px;
+        font-family: h;
+        text-align: center;
+        padding:  4px 10px;
+        background-color: rgba(215, 14, 14, 0.729);
+        border-radius: 10px;
+         
+
+      }
+      & #icon{
+        font-size: 12px;
+        text-align: center;
+        margin-left:-3px;
+       
+      }
+    }   
+    #search-bar{
+      width: 300px;
+      height: 40px;
+      border-radius: 20px;
+      padding-left: 15px;
+      margin-top: 15px;
+    }
+    #title{
+       font-family: f;
+    }
